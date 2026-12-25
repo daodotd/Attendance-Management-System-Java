@@ -1,0 +1,13 @@
+main.view.frame.UserRegistrationForm
+main.view.frame.UserRegistrationForm$12
+main.view.frame.UserRegistrationForm$1
+main.view.frame.UserRegistrationForm$10
+main.view.frame.UserRegistrationForm$2
+main.view.frame.UserRegistrationForm$11
+main.view.frame.UserRegistrationForm$5
+main.view.frame.UserRegistrationForm$6
+main.view.frame.UserRegistrationForm$3
+main.view.frame.UserRegistrationForm$4
+main.view.frame.UserRegistrationForm$9
+main.view.frame.UserRegistrationForm$7
+main.view.frame.UserRegistrationForm$8
